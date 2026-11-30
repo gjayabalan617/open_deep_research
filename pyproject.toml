@@ -44,6 +44,10 @@ dependencies = [
     "mcp>=1.9.4",
     "langchain-aws>=0.2.28",
     "pandas>=2.3.1",
+    "youtube-transcript-api>=1.2.0",
+    "markdown-it-py>=3.0.0",
+    "watchfiles>=1.0.0",
+    "pyyaml>=6.0",
 ]
 
 [project.optional-dependencies]
@@ -54,15 +58,17 @@ requires = ["setuptools>=73.0.0", "wheel"]
 build-backend = "setuptools.build_meta"
 
 [tool.setuptools]
-packages = ["open_deep_research", "legacy", "tests"]
+packages = ["open_deep_research", "article_pipeline", "legacy", "tests"]
 
 [tool.setuptools.package-dir]
 "open_deep_research" = "src/open_deep_research"
+"article_pipeline" = "src/article_pipeline"
 "legacy" = "src/legacy"
 "tests" = "tests"
 
 [tool.setuptools.package-data]
 "*" = ["py.typed"]
+"article_pipeline" = ["template.md"]
 
 [tool.ruff]
 lint.select = [

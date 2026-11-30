@@ -826,6 +826,8 @@ MODEL_TOKEN_LIMITS = {
     "bedrock:us.anthropic.claude-sonnet-4-20250514-v1:0": 200000,
     "bedrock:us.anthropic.claude-opus-4-20250514-v1:0": 200000,
     "anthropic.claude-opus-4-1-20250805-v1:0": 200000,
+    # Catch-all for newer Claude models (checked last because lookup is by substring)
+    "anthropic:claude": 200000,
 }
 
 def get_model_token_limit(model_string):
